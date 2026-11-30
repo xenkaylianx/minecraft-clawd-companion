@@ -1,0 +1,26 @@
+{
+ "expressions": [
+  "normal",
+  "blink",
+  "hurt",
+  "happy",
+  "dead",
+  "sleepy",
+  "surprised",
+  "angry",
+  "crying",
+  "eating",
+  "eating_chew"
+ ],
+ "poses": [
+  "idle",
+  "walk0",
+  "walk1",
+  "walk2",
+  "walk3",
+  "dig0",
+  "dig1",
+  "hold",
+  "look"
+ ]
+}

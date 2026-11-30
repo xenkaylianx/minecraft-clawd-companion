@@ -1,0 +1,39 @@
+# dependencies
+node_modules/
+
+# secrets / local config
+.env
+.env.*
+!.env.example
+
+# logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# editors / temp
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.tmp
+*.bak
+__pycache__/
+*.pyc
+
+# local test server files (only start-server.bat and server.properties are tracked)
+server/*
+!server/start-server.bat
+!server/server.properties
+
+# release archives
+*.zip

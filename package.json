@@ -1,0 +1,31 @@
+{
+  "name": "clawd-companion",
+  "version": "0.1.0",
+  "description": "Clawd —— Minecraft Java 版 26.1.x AI 陪玩小螃蟹机器人（mineflayer，非官方粉丝作品）",
+  "private": true,
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node src/check.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "minecraft",
+    "mineflayer",
+    "bot",
+    "companion",
+    "clawd",
+    "ai",
+    "llm"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "18.0.10",
+    "minecraft-protocol": "1.68.0",
+    "mineflayer": "4.39.0",
+    "mineflayer-collectblock": "1.6.0",
+    "mineflayer-pathfinder": "2.4.5"
+  }
+}
